@@ -1,0 +1,11 @@
+{
+  "success": true,
+  "trail": [
+    { "x": 0, "y": 0 },
+    { "x": 1, "y": 0 },
+    { "x": 1, "y": 1 },
+    { "x": 1, "y": 2 }
+  ],
+  "pointOfFailure": { "x": 1, "y": 2 },
+  "directionOfCollision": "up"
+}
